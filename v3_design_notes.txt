@@ -1,0 +1,8 @@
+SOS Bicharada — Versão 3 do Site (v3)
+=====================================
+
+Ambiente cozy em todo o site: fundos creme/marfim quentes, cabeçalho claro com menu em pílula amarela, tipografia orgânica (Nunito) importada diretamente no style.css e sombras suaves sem linhas rígidas.
+
+Novo Hero na Homepage: layout de 2 colunas com o texto original intacto à esquerda e a foto gatos_grupo.jpg à direita numa moldura branca arredondada, com recorte focado nos 4 gatos na caminha.
+
+Cartões de Donativos preservados: mantidos os 2 cartões iguais (Dados Bancários com cópia individual de NIB, IBAN e BIC/SWIFT + MB WAY com botão de cópia), agora adaptados ao novo estilo quente e acolhedor, tanto na Homepage como na página Donativos.

@@ -1,0 +1,23 @@
+SOS Bicharada — Versão 2 do Site (v2)
+=====================================
+
+Como pré-visualizar no teu Mac:
+1. Extrai este ZIP para a tua pasta:
+   /Users/paulotalhadas/Documents/site_sos
+
+2. Pré-visualização rápida:
+   Faz duplo clique em "index.html".
+   NOTA sobre o vídeo do YouTube: ao abrir diretamente via ficheiro local (file://),
+   o YouTube pode mostrar "Error 153" porque o browser não envia cabeçalho HTTP Referer.
+
+3. Pré-visualização completa (com vídeo do YouTube a funcionar 100%):
+   Abre o Terminal no Mac e corre estes dois comandos:
+     cd /Users/paulotalhadas/Documents/site_sos
+     python3 -m http.server 8000
+   Depois abre no Safari ou Chrome: http://localhost:8000
+   (No Cloudflare Pages ou GitHub Pages o vídeo funciona automaticamente.)
+
+Novidades na v2:
+- Vídeo do YouTube atualizado com referrerpolicy="strict-origin-when-cross-origin" e link direto.
+- Secção de donativos reorganizada num layout harmonioso 3 + 1 (NIB, IBAN e BIC/SWIFT em trio + MB WAY em destaque por baixo), tanto na Homepage como em Donativos.
+- Link do Facebook atualizado para https://www.facebook.com/sosbicharada (compatível com desktop e app mobile).

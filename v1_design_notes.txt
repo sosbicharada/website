@@ -1,0 +1,25 @@
+SOS Bicharada — Primeira Versão do Site (v1)
+============================================
+
+Como pré-visualizar no teu Mac:
+1. Extrai este ZIP para a tua pasta:
+   /Users/paulotalhadas/Documents/site_sos
+2. Faz duplo clique no ficheiro "index.html" para abrir no Safari ou Chrome.
+3. Navega entre todas as páginas pelo menu superior.
+
+O que já está incluído:
+- index.html      -> Sobre nós (página inicial)
+- noticias.html   -> Notícias (arranque vazio com modelo pronto para cartões)
+- socio.html      -> Ser Sócio (com imagem tornar_socio.png e link do formulário)
+- donativos.html  -> Donativos (cartões interativos de cópia + donativos em géneros)
+- loja.html       -> Loja ("Brevemente...")
+- galeria.html    -> Galeria (grelha responsiva + Lightbox interativo)
+- contactos.html  -> Contactos (cartões clicáveis + Google Maps incorporado)
+- css/style.css   -> Estilos partilhados por todas as páginas
+- js/main.js      -> Menu mobile, botões de copiar e Lightbox
+- images/         -> Já inclui sos_logo.jpg e tornar_socio.png
+
+Como adicionar fotos na Galeria:
+- Coloca as fotos dos gatos em: images/galeria/
+  (ex.: gato-01.jpg, gato-02.jpg, gato-03.jpg)
+- Para adicionar mais do que 3 fotos, basta duplicar um bloco <article class="cartao-foto"> em galeria.html.

@@ -7,8 +7,86 @@
   <link rel="icon" type="image/jpeg" href="images/sos_logo.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    /* Alarga apenas o contentor da galeria para as 3 fotos por linha ficarem maiores */
+    .galeria-container {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .galeria-intro {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 2.5rem;
+    }
+
+    .galeria-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .cartao-foto {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transition: transform 0.25s ease;
+    }
+
+    .cartao-foto:hover {
+      transform: translateY(-4px);
+    }
+
+    .cartao-imagem-wrap {
+      width: 100%;
+      aspect-ratio: 4 / 4;
+      overflow: hidden;
+      border-radius: 14px;
+    }
+
+    .cartao-imagem-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      cursor: pointer;
+      transition: transform 0.35s ease;
+    }
+
+    .cartao-foto:hover .cartao-imagem-wrap img {
+      transform: scale(1.03);
+    }
+
+    .foto-nome {
+      font-family: 'Kalam', cursive;
+      font-size: 1.45rem;
+      font-weight: 400;
+      font-style: italic;
+      text-align: center;
+      margin: 0.85rem 0 0.35rem;
+      letter-spacing: 0.02em;
+      line-height: 1.2;
+    }
+
+    /* Responsividade: 2 por linha em tablet, 1 por linha em telemóvel */
+    @media (max-width: 960px) {
+      .galeria-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .galeria-grid {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+      }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -29,7 +107,9 @@
           <li><a href="index.html">Sobre nós</a></li>
           <li><a href="noticias.html">Notícias</a></li>
           <li><a href="socio.html">Ser Sócio</a></li>
+          <li><a href="voluntariado.html">Voluntariado</a></li>
           <li><a href="donativos.html">Donativos</a></li>
+          <li><a href="apadrinhar.html">Apadrinhar</a></li>
           <li><a href="loja.html">Loja</a></li>
           <li><a href="galeria.html" class="ativo">Galeria</a></li>
           <li><a href="contactos.html">Contactos</a></li>
@@ -44,57 +124,211 @@
         <h1>Galeria</h1>
       </div>
     </section>
-<div class="section-header-center">
-  <p>Porque eles são a nossa primeira razão de nos dedicarmos ao que fazemos, aqui apresentamos algumas das nossas celebridades felinas.</p>
-</div>
+
     <section class="section">
-      <div class="container">
+      <div class="galeria-container">
+        <div class="galeria-intro">
+          <p>Porque eles são a nossa primeira razão de nos dedicarmos ao que fazemos, aqui apresentamos algumas das nossas celebridades felinas.</p>
+        </div>
+
         <!--
           COMO ADICIONAR FOTOS:
-          1. Coloca as imagens na pasta images/galeria/ (ex.: gato-01.jpg, gato-02.jpg, gato-03.jpg).
-          2. Duplica um bloco <article class="cartao-foto"> por cada nova foto que quiseres mostrar.
+          1. Coloca a imagem na pasta images/ (ex.: Mia.jpeg).
+          2. Duplica um bloco <article class="cartao-foto"> abaixo e atualiza o src, o alt e o texto em <p class="foto-nome">.
         -->
         <div class="galeria-grid">
           <article class="cartao-foto">
             <div class="cartao-imagem-wrap">
               <img
-                src="images/galeria/gato-01.jpg"
-                alt="Gatinho da SOS Bicharada"
+                src="images/Vitinho.jpeg"
+                alt="Vitinho"
                 loading="lazy"
                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
               />
               <div class="foto-placeholder" style="display:none;">
-                Adiciona a foto em<br /><strong>images/galeria/gato-01.jpg</strong>
+                Adiciona a foto em<br /><strong>images/Vitinho.jpeg</strong>
               </div>
             </div>
+            <p class="foto-nome">Vitinho</p>
           </article>
 
           <article class="cartao-foto">
             <div class="cartao-imagem-wrap">
               <img
-                src="images/galeria/gato-02.jpg"
-                alt="Gatinho da SOS Bicharada"
+                src="images/Xaninha.jpeg"
+                alt="Xaninha"
                 loading="lazy"
                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
               />
               <div class="foto-placeholder" style="display:none;">
-                Adiciona a foto em<br /><strong>images/galeria/gato-02.jpg</strong>
+                Adiciona a foto em<br /><strong>images/Xaninha.jpeg</strong>
               </div>
             </div>
+            <p class="foto-nome">Xaninha</p>
           </article>
 
           <article class="cartao-foto">
             <div class="cartao-imagem-wrap">
               <img
-                src="images/galeria/gato-03.jpg"
-                alt="Gatinho da SOS Bicharada"
+                src="images/Hobbes.jpeg"
+                alt="Hobbes"
                 loading="lazy"
                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
               />
               <div class="foto-placeholder" style="display:none;">
-                Adiciona a foto em<br /><strong>images/galeria/gato-03.jpg</strong>
+                Adiciona a foto em<br /><strong>images/Hobbes.jpeg</strong>
               </div>
             </div>
+            <p class="foto-nome">Hobbes</p>
+          </article>
+
+          <article class="cartao-foto">
+            <div class="cartao-imagem-wrap">
+              <img
+                src="images/Dinis.jpeg"
+                alt="Dinis"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="foto-placeholder" style="display:none;">
+                Adiciona a foto em<br /><strong>images/Dinis.jpeg</strong>
+              </div>
+            </div>
+            <p class="foto-nome">Dinis</p>
+          </article>
+          <article class="cartao-foto">
+            <div class="cartao-imagem-wrap">
+              <img
+                src="images/Blue.jpg"
+                alt="Blue"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="foto-placeholder" style="display:none;">
+                Adiciona a foto em<br /><strong>images/Blue.jpg</strong>
+              </div>
+            </div>
+            <p class="foto-nome">Blue</p>
+          </article>
+
+          <article class="cartao-foto">
+            <div class="cartao-imagem-wrap">
+              <img
+                src="images/Sunny.jpg"
+                alt="Sunny"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="foto-placeholder" style="display:none;">
+                Adiciona a foto em<br /><strong>images/Sunny.jpg</strong>
+              </div>
+            </div>
+            <p class="foto-nome">Sunny</p>
+          </article>
+
+          <article class="cartao-foto">
+            <div class="cartao-imagem-wrap">
+              <img
+                src="images/Turtle.jpg"
+                alt="Turtle"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="foto-placeholder" style="display:none;">
+                Adiciona a foto em<br /><strong>images/Turtle.jpg</strong>
+              </div>
+            </div>
+            <p class="foto-nome">Turtle</p>
+          </article>
+
+          <article class="cartao-foto">
+            <div class="cartao-imagem-wrap">
+              <img
+                src="images/Morgana.jpg"
+                alt="Morgana"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="foto-placeholder" style="display:none;">
+                Adiciona a foto em<br /><strong>images/Morgana.jpg</strong>
+              </div>
+            </div>
+            <p class="foto-nome">Morgana</p>
+          </article>
+
+          <article class="cartao-foto">
+            <div class="cartao-imagem-wrap">
+              <img
+                src="images/Pirata.jpg"
+                alt="Pirata"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="foto-placeholder" style="display:none;">
+                Adiciona a foto em<br /><strong>images/Pirata.jpg</strong>
+              </div>
+            </div>
+            <p class="foto-nome">Pirata</p>
+          </article>
+
+          <article class="cartao-foto">
+            <div class="cartao-imagem-wrap">
+              <img
+                src="images/Bentinho.jpg"
+                alt="Bentinho"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="foto-placeholder" style="display:none;">
+                Adiciona a foto em<br /><strong>images/Bentinho.jpg</strong>
+              </div>
+            </div>
+            <p class="foto-nome">Bentinho</p>
+          </article>
+
+          <article class="cartao-foto">
+            <div class="cartao-imagem-wrap">
+              <img
+                src="images/Alice.jpg"
+                alt="Alice"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="foto-placeholder" style="display:none;">
+                Adiciona a foto em<br /><strong>images/Alice.jpg</strong>
+              </div>
+            </div>
+            <p class="foto-nome">Alice</p>
+          </article>
+
+          <article class="cartao-foto">
+            <div class="cartao-imagem-wrap">
+              <img
+                src="images/Zeus.jpg"
+                alt="Zeus"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="foto-placeholder" style="display:none;">
+                Adiciona a foto em<br /><strong>images/Zeus.jpg</strong>
+              </div>
+            </div>
+            <p class="foto-nome">Zeus</p>
+          </article>
+
+          <article class="cartao-foto">
+            <div class="cartao-imagem-wrap">
+              <img
+                src="images/Haris.jpg"
+                alt="Haris"
+                loading="lazy"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+              />
+              <div class="foto-placeholder" style="display:none;">
+                Adiciona a foto em<br /><strong>images/Haris.jpg</strong>
+              </div>
+            </div>
+            <p class="foto-nome">Haris</p>
           </article>
         </div>
       </div>

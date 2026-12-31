@@ -1266,3 +1266,25 @@ a.contacto-valor:hover {
     grid-template-columns: 1fr;
   }
 }
+/* === Justificação global de parágrafos (fora de blocos especiais) === */
+main p {
+  text-align: justify;
+  hyphens: auto;
+}
+
+/* Exceções: manter centrado ou alinhado à esquerda em botões, avisos, cartões curtos e formulários */
+.apadrinhar-cta,
+.form-fallback,
+.video-fallback,
+.socio-cta-box p,
+.agradecimento-box p,
+.estado-vazio p,
+.cartao-info p,
+.hero p,
+.section-header-center p,
+.dado-info p,
+.outras-formas-titulo,
+form p,
+iframe {
+  text-align: center;
+}
